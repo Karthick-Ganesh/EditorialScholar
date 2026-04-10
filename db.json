@@ -1,0 +1,574 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Julian Thorne",
+      "dob": "1995-04-12",
+      "city": "Oxford",
+      "email": "julian@archive.edu",
+      "password": "password123"
+    },
+    {
+      "id": "2",
+      "name": "Elena Vance",
+      "dob": "1998-08-22",
+      "city": "London",
+      "email": "elena@archive.edu",
+      "password": "password123"
+    },
+    {
+      "id": "3",
+      "name": "Vikram S.",
+      "dob": "2002-11-05",
+      "city": "Vellore",
+      "email": "vikram@university.edu",
+      "password": "password123"
+    },
+    {
+      "id": "4",
+      "name": "Amelie Dupont",
+      "dob": "2000-01-30",
+      "city": "Paris",
+      "email": "amelie@archive.edu",
+      "password": "password123"
+    },
+    {
+      "id": "5",
+      "name": "Marcus Sterling",
+      "dob": "1997-06-15",
+      "city": "New York",
+      "email": "marcus@archive.edu",
+      "password": "password123"
+    },
+    {
+      "name": "Karthick Ganesh",
+      "email": "karthickganesh131@gmail.com",
+      "dob": "2006-12-11",
+      "city": "TIRUNELVELI",
+      "password": "Sharing@1234",
+      "id": "UpanAy5rleM"
+    }
+  ],
+  "books": [
+    {
+      "id": "1",
+      "title": "The Shadow over Oxford",
+      "author": "Julian Thorne",
+      "category": "Crime",
+      "coverUrl": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?w=600&q=80",
+      "engagementScore": 124
+    },
+    {
+      "id": "2",
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen",
+      "category": "Educational",
+      "coverUrl": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80",
+      "engagementScore": 89
+    },
+    {
+      "id": "3",
+      "title": "Flight Dynamics of Commercial Aircraft",
+      "author": "Aerospace Institute",
+      "category": "Science",
+      "coverUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=80",
+      "engagementScore": 45
+    },
+    {
+      "id": "4",
+      "title": "Advanced French Grammar",
+      "author": "Monique Leroy",
+      "category": "Educational",
+      "coverUrl": "url_here",
+      "engagementScore": 32
+    },
+    {
+      "id": "5",
+      "title": "Digital Logic and Verilog Design",
+      "author": "Stephen Brown",
+      "category": "Technology",
+      "coverUrl": "url_here",
+      "engagementScore": 76
+    },
+    {
+      "id": "6",
+      "title": "The Midnight Shift",
+      "author": "S. Cawthon",
+      "category": "Thriller",
+      "coverUrl": "https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?w=600&q=80",
+      "engagementScore": 150
+    },
+    {
+      "id": "7",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Motivational",
+      "coverUrl": "url_here",
+      "engagementScore": 210
+    },
+    {
+      "id": "8",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "category": "Romantic",
+      "coverUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&q=80",
+      "engagementScore": 115
+    },
+    {
+      "id": "9",
+      "title": "The Silk Roads",
+      "author": "Peter Frankopan",
+      "category": "History",
+      "coverUrl": "https://images.unsplash.com/photo-1461360228754-6e81c478b882?w=600&q=80",
+      "engagementScore": 67
+    },
+    {
+      "id": "10",
+      "title": "Clean Architecture",
+      "author": "Robert C. Martin",
+      "category": "Technology",
+      "coverUrl": "url_here",
+      "engagementScore": 95
+    },
+    {
+      "id": "11",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "category": "Fiction",
+      "coverUrl": "https://images.unsplash.com/photo-1547823065-4cbbb2d4d185?w=600&q=80",
+      "engagementScore": 180
+    },
+    {
+      "id": "12",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "category": "Science",
+      "coverUrl": "url_here",
+      "engagementScore": 140
+    },
+    {
+      "id": "13",
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "category": "Crime",
+      "coverUrl": "url_here",
+      "engagementScore": 92
+    },
+    {
+      "id": "14",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "category": "Devotional",
+      "coverUrl": "url_here",
+      "engagementScore": 105
+    },
+    {
+      "id": "15",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "coverUrl": "url_here",
+      "engagementScore": 165
+    },
+    {
+      "id": "16",
+      "title": "Mastering React and Web Security",
+      "author": "Cassandra Vance",
+      "category": "Technology",
+      "coverUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80",
+      "engagementScore": 310
+    },
+    {
+      "id": "17",
+      "title": "Wide-Body Aviation: A350 & A380 Systems",
+      "author": "Captain J. Reynolds",
+      "category": "Science",
+      "coverUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=80",
+      "engagementScore": 85
+    },
+    {
+      "id": "18",
+      "title": "Data Structures & Algorithmic Design",
+      "author": "Dr. Alan Turing",
+      "category": "Educational",
+      "coverUrl": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600&q=80",
+      "engagementScore": 142
+    },
+    {
+      "id": "19",
+      "title": "Embedded Systems: 8051 Microcontrollers",
+      "author": "Michael Barr",
+      "category": "Technology",
+      "coverUrl": "url_here",
+      "engagementScore": 60
+    },
+    {
+      "id": "20",
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "category": "Fantasy",
+      "coverUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=80",
+      "engagementScore": 285
+    },
+    {
+      "id": "21",
+      "title": "Into the Wild",
+      "author": "Jon Krakauer",
+      "category": "Adventure",
+      "coverUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&q=80",
+      "engagementScore": 130
+    },
+    {
+      "id": "22",
+      "title": "Leaves of Grass",
+      "author": "Walt Whitman",
+      "category": "Poetry",
+      "coverUrl": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600&q=80",
+      "engagementScore": 75
+    },
+    {
+      "id": "23",
+      "title": "Bossypants",
+      "author": "Tina Fey",
+      "category": "Comedy",
+      "coverUrl": "url_here",
+      "engagementScore": 190
+    }
+  ],
+  "reviews": [
+    {
+      "id": "101",
+      "bookId": 1,
+      "userId": 2,
+      "username": "Elena Vance",
+      "content": "Thorne manages to weave the gothic architecture directly into the suspense. A chilling exploration of academic ambition turned into a lethal obsession.",
+      "knowledgeRating": {
+        "actionableAdvice": 2,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Dark Atmosphere",
+        "Historical Rigor"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "elena@archive.edu"
+      },
+      "upvotes": 152,
+      "createdAt": "2023-10-12T10:00:00Z"
+    },
+    {
+      "id": "102",
+      "bookId": 1,
+      "userId": 5,
+      "username": "Marcus Sterling",
+      "content": "The tension is palpable. I found the references to historical manuscripts particularly well-researched. It's rare to find a thriller that respects its setting this deeply.",
+      "knowledgeRating": {
+        "actionableAdvice": 3,
+        "perspectiveShift": 4
+      },
+      "accessibilityTags": [
+        "Complex Motives"
+      ],
+      "prerequisites": [
+        9
+      ],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": null
+      },
+      "upvotes": 89,
+      "createdAt": "2023-11-05T14:30:00Z"
+    },
+    {
+      "id": "103",
+      "bookId": 2,
+      "userId": 3,
+      "username": "Vikram S.",
+      "content": "An absolute necessity for understanding graph traversals and recurrence relations. The master theorem section cleared up weeks of confusion.",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Academic",
+        "Math Heavy"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "vikram@university.edu"
+      },
+      "upvotes": 210,
+      "createdAt": "2024-01-15T09:15:00Z"
+    },
+    {
+      "id": "104",
+      "bookId": 5,
+      "userId": 3,
+      "username": "Vikram S.",
+      "content": "Excellent breakdown of logic gates and K-maps. The distinction between wire and reg assignments in Verilog finally clicked for me.",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 3
+      },
+      "accessibilityTags": [
+        "Technical",
+        "Academic"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "vikram@university.edu"
+      },
+      "upvotes": 145,
+      "createdAt": "2024-02-02T11:20:00Z"
+    },
+    {
+      "id": "105",
+      "bookId": 4,
+      "userId": 4,
+      "username": "Amelie Dupont",
+      "content": "Parfait pour réviser les conjugaisons et les accords de genre. Very well structured for intermediate learners.",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 2
+      },
+      "accessibilityTags": [
+        "Easy to Read"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": null
+      },
+      "upvotes": 65,
+      "createdAt": "2023-09-20T16:45:00Z"
+    },
+    {
+      "id": "106",
+      "bookId": 3,
+      "userId": 1,
+      "username": "Julian Thorne",
+      "content": "A rigorous look at wide-body aircraft dynamics. Essential reading before attempting any commercial pilot simulation training.",
+      "knowledgeRating": {
+        "actionableAdvice": 4,
+        "perspectiveShift": 4
+      },
+      "accessibilityTags": [
+        "Technical",
+        "Math Heavy"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "julian@archive.edu"
+      },
+      "upvotes": 82,
+      "createdAt": "2023-12-10T08:00:00Z"
+    },
+    {
+      "id": "107",
+      "bookId": 7,
+      "userId": 2,
+      "username": "Elena Vance",
+      "content": "Completely shifted how I approach my daily routines. The 1% rule is highly actionable.",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Easy to Read",
+        "Motivational"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "elena@archive.edu"
+      },
+      "upvotes": 340,
+      "createdAt": "2024-01-05T13:10:00Z"
+    },
+    {
+      "id": "108",
+      "bookId": 6,
+      "userId": 5,
+      "username": "Marcus Sterling",
+      "content": "The animatronic lore pacing in this novel is terrifying. The suspense around the night shifts kept me awake.",
+      "knowledgeRating": {
+        "actionableAdvice": 1,
+        "perspectiveShift": 3
+      },
+      "accessibilityTags": [
+        "Dark Atmosphere",
+        "Spoiler Protected"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": null
+      },
+      "upvotes": 120,
+      "createdAt": "2023-10-31T23:59:00Z"
+    },
+    {
+      "id": "109",
+      "bookId": 11,
+      "userId": 4,
+      "username": "Amelie Dupont",
+      "content": "A masterpiece of world-building. The political and ecological themes are incredibly prescient.",
+      "knowledgeRating": {
+        "actionableAdvice": 2,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Complex Motives",
+        "Classic"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "amelie@archive.edu"
+      },
+      "upvotes": 280,
+      "createdAt": "2023-08-14T10:20:00Z"
+    },
+    {
+      "id": "110",
+      "bookId": 10,
+      "userId": 3,
+      "username": "Vikram S.",
+      "content": "A must-read for any software engineering student. It drastically improved the architecture of my React projects.",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 4
+      },
+      "accessibilityTags": [
+        "Technical",
+        "Academic"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": null
+      },
+      "upvotes": 195,
+      "createdAt": "2024-03-01T15:45:00Z"
+    },
+    {
+      "id": "112",
+      "bookId": 16,
+      "userId": "1",
+      "username": "Julian Thorne",
+      "content": "An absolute lifesaver for my latest multi-layer security login project. The chapters on state management and contextual routing are unmatched.",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 4
+      },
+      "accessibilityTags": [
+        "Technical",
+        "Actionable",
+        "Academic"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "julian@archive.edu"
+      },
+      "upvotes": 42,
+      "createdAt": "2024-03-12T10:00:00Z"
+    },
+    {
+      "id": "113",
+      "bookId": 16,
+      "userId": "2",
+      "username": "Elena Vance",
+      "content": "Dense, but incredibly rewarding. It fundamentally changed how I view component architecture.",
+      "knowledgeRating": {
+        "actionableAdvice": 4,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Dense Vocabulary",
+        "Technical"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": null
+      },
+      "upvotes": 18,
+      "createdAt": "2024-03-15T14:30:00Z"
+    },
+    {
+      "id": "114",
+      "bookId": 16,
+      "userId": "4",
+      "username": "Amelie Dupont",
+      "content": "I struggled a bit with the advanced API integration chapters, but the foundational code structure advice is solid.",
+      "knowledgeRating": {
+        "actionableAdvice": 3,
+        "perspectiveShift": 3
+      },
+      "accessibilityTags": [
+        "Jargon-Heavy"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "amelie@archive.edu"
+      },
+      "upvotes": 7,
+      "createdAt": "2024-04-01T09:15:00Z"
+    },
+    {
+      "bookId": 3,
+      "userId": "UpanAy5rleM",
+      "username": "Karthick Ganesh",
+      "content": "Nice!!!!!!!! Good for flight enthusiast and nerds!",
+      "knowledgeRating": {
+        "actionableAdvice": 3,
+        "perspectiveShift": 4
+      },
+      "accessibilityTags": [
+        "Academic"
+      ],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": null
+      },
+      "upvotes": 3,
+      "createdAt": "2026-04-10T08:07:45.947Z",
+      "id": "TTsODCa8j3U"
+    },
+    {
+      "bookId": 1,
+      "userId": "UpanAy5rleM",
+      "username": "Karthick Ganesh",
+      "content": "Very interesting",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Beginner-Friendly",
+        "Fast-Paced",
+        "Technical"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": false,
+        "contactMethod": ""
+      },
+      "upvotes": 0,
+      "createdAt": "2026-04-10T12:15:16.520Z",
+      "id": "PiR8bhEot6g"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
