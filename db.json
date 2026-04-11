@@ -365,7 +365,7 @@
         "willingToLend": true,
         "contactMethod": "julian@archive.edu"
       },
-      "upvotes": 82,
+      "upvotes": 83,
       "createdAt": "2023-12-10T08:00:00Z"
     },
     {
@@ -527,26 +527,6 @@
       "createdAt": "2024-04-01T09:15:00Z"
     },
     {
-      "bookId": 3,
-      "userId": "UpanAy5rleM",
-      "username": "Karthick Ganesh",
-      "content": "Nice!!!!!!!! Good for flight enthusiast and nerds!",
-      "knowledgeRating": {
-        "actionableAdvice": 3,
-        "perspectiveShift": 4
-      },
-      "accessibilityTags": [
-        "Academic"
-      ],
-      "passItOn": {
-        "willingToLend": false,
-        "contactMethod": null
-      },
-      "upvotes": 3,
-      "createdAt": "2026-04-10T08:07:45.947Z",
-      "id": "TTsODCa8j3U"
-    },
-    {
       "bookId": 1,
       "userId": "UpanAy5rleM",
       "username": "Karthick Ganesh",
@@ -568,6 +548,51 @@
       "upvotes": 0,
       "createdAt": "2026-04-10T12:15:16.520Z",
       "id": "PiR8bhEot6g"
+    },
+    {
+      "bookId": 3,
+      "userId": "UpanAy5rleM",
+      "username": "Karthick Ganesh",
+      "content": "Super!",
+      "knowledgeRating": {
+        "actionableAdvice": 5,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Technical",
+        "Academic"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "karthickganesh131@gmail.com"
+      },
+      "upvotes": 0,
+      "createdAt": "2026-04-11T04:58:40.375Z",
+      "id": "Unol6DSDBfU"
+    },
+    {
+      "bookId": 8,
+      "userId": "UpanAy5rleM",
+      "username": "Karthick Ganesh",
+      "content": "I love ammu !",
+      "knowledgeRating": {
+        "actionableAdvice": 3,
+        "perspectiveShift": 5
+      },
+      "accessibilityTags": [
+        "Beginner-Friendly",
+        "Illustrated",
+        "Slow Burn"
+      ],
+      "prerequisites": [],
+      "passItOn": {
+        "willingToLend": true,
+        "contactMethod": "karthickganesh131@gmail.com"
+      },
+      "upvotes": 0,
+      "createdAt": "2026-04-11T05:00:37.856Z",
+      "id": "dgI7Z_Kr4ks"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
